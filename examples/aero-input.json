@@ -1,0 +1,23 @@
+{
+  "parameters": {
+    "slantAngleDeg": 25,
+    "noseRadius": 0.1,
+    "length": 1.044,
+    "height": 0.288
+  },
+  "requirements": {
+    "maxDragCoefficient": 0.24,
+    "maxGridChange": 0.12,
+    "maxIterativeBand": 0.01
+  },
+  "levels": [
+    3,
+    4
+  ],
+  "processors": 6,
+  "cadquery": ".venv-cad/bin/python",
+  "runner": {
+    "kind": "docker",
+    "image": "opencfd/openfoam-default@sha256:33fb575aa9980d2bc42fd58c75ae698c489293ba30c991380fe3f899c622f319"
+  }
+}
