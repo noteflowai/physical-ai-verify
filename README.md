@@ -2,10 +2,10 @@
 
 Two checks from the PAI Design Workbench, published as runnable source.
 
-| Check | Script | Write-up |
-| --- | --- | --- |
-| Mount an accepted CAD part on a robot arm: mass check, MuJoCo trials, MJCF and OpenUSD export | `native/robot_sim.py` | [docs/PHYSICS.md](docs/PHYSICS.md) |
-| Run a pinned OpenFOAM case on two grids and apply four checks, locally or on AWS Batch (the Batch path also re-hashes what comes back) | `native/cfd_review.py` | [docs/AERO.md](docs/AERO.md) |
+| Check | Script | Write-up | Article |
+| --- | --- | --- | --- |
+| Mount an accepted CAD part on a robot arm: mass check, MuJoCo trials, MJCF and OpenUSD export | `native/robot_sim.py` | [docs/PHYSICS.md](docs/PHYSICS.md) | [中文](https://lab.oneai.host/projects-workbench-cad-robot-evidence/) · [EN](https://lab.oneai.host/en/projects-workbench-cad-robot-evidence-en/) · [日本語](https://lab.oneai.host/ja/projects-workbench-cad-robot-evidence-ja/) |
+| Run a pinned OpenFOAM case on two grids and apply four checks, locally or on AWS Batch (the Batch path also re-hashes what comes back) | `native/cfd_review.py` | [docs/AERO.md](docs/AERO.md) | [中文](https://lab.oneai.host/projects-workbench-batch-cfd-review/) · [EN](https://lab.oneai.host/en/projects-workbench-batch-cfd-review-en/) · [日本語](https://lab.oneai.host/ja/projects-workbench-batch-cfd-review-ja/) |
 
 ## What this repository is
 
