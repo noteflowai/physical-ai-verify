@@ -1,4 +1,4 @@
-# Physical AI design checks
+# Physical AI verify
 
 Two checks from the PAI Design Workbench, published as runnable source.
 
